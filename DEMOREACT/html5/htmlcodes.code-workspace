@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../FE -209/foodapp"
+		},
+		{
+			"path": "../../FE -209"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "FE -209"
+	}
+}
